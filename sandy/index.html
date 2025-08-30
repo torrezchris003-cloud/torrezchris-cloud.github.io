@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entre cada latido</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Open+Sans&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body onclick="PlayAudio()">   
+    <audio id="audio1" loop>
+        <source src="audio/017-SANDY___JHON_TRAVOLTA.MP3" type="audio/mpeg">
+        <source src="audio/017-SANDY___JHON_TRAVOLTA.ogg" type="audio/ogg">
+    </audio>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <div class="background-image"></div>
+
+  <div class="stars"></div>
+  <div class="container">
+  <div class="message" >
+   
+    “Bienvenida Sandy, esta no es solo una página ordinaria sino. Es un rincón hecho para ti,
+    con cada pensamiento que me inspiras, con cada palabra que nace
+    cuando pienso en lo que significas......... No hay prisa aquí, solo intención.
+    Cada detalle, cada frase, cada silencio entre líneas fue creado con cariño, con admiración profunda,
+    con esa ternura que no siempre se puede decir en voz alta.y no se pude decir en un breve mensaje,
+    Mientras caminas por este espacio,Y te adentras más y más, espero que te guste mucho.
+    Que cada parte te susurre algo bonito, algo tuyo. Esta página es para ti,
+    porque tú la haces especial simplemente al estar aquí. Ojalá te guste lo que encuentres,
+    y que cada paso que des dentro de ella te haga sentir.........., pero espero que no puedas llegar
+    al final xq hay una cosa secreta y esa que se quede asi.”
+    <br>
+    <a href="Sn.html" class="boton-redireccion">sigue</a>
+     
+  </div>
+  
+  </div>
+
+  <script>
+    for (let i = 0; i < 100; i++) {
+      const star = document.createElement('div');
+      star.className = 'star';
+      star.style.top = Math.random() * 100 + '%';
+      star.style.left = Math.random() * 100 + '%';
+      star.style.animationDelay = "${Math.random() * 5}s";
+
+      document.querySelector('.stars').appendChild(star);
+    }
+  </script>
+
+  <script>
+    function PlayAudio(){
+        document.getElementById("audio1").play();
+    }
+
+</script>
+
+
+
+
+</body>
+</html>
